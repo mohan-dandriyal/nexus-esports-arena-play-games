@@ -1,0 +1,446 @@
+{
+  "brand": {
+    "name": "NEXUS",
+    "subName": "ESPORTS ARENA",
+    "tagline": "PLAY • COMPETE • CONQUER",
+    "liveRigsOnline": 38,
+    "totalRigs": 48,
+    "pingMs": 4,
+    "hours": "Open Daily • 10:00 AM – 03:00 AM",
+    "address": "742 Neon Arcade Blvd, Cyber District, NY 10013",
+    "phone": "+1 (212) 555-0194",
+    "email": "arena@nexusesports.gg"
+  },
+  "header": {
+    "navLinks": [
+      { "id": "home", "label": "Arena", "href": "#home" },
+      { "id": "about", "label": "About", "href": "#about" },
+      { "id": "game-night", "label": "Game Night", "href": "#game-night" },
+      { "id": "zones", "label": "Play Zones", "href": "#zones" },
+      { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+      { "id": "faq", "label": "FAQ", "href": "#faq" }
+    ],
+    "ctaText": "Book A Rig",
+    "ctaHref": "#reserve"
+  },
+  "hero": {
+    "subtitle": "PLAY • COMPETE • CONQUER",
+    "titleLines": ["PLAY, COMPETE", "SQUAD UP &", "DOMINATE"],
+    "titleHighlightPrefix": "THE",
+    "titleHighlightWord": "ARENA",
+    "description": "Enter the next-gen esports arena. Unleash 360Hz QD-OLED RTX 5090 performance, 5v5 LAN scrims, and weekly tournament brackets.",
+    "image": "/images/zone-pc.jpg",
+    "primaryCta": {
+      "label": "Explore Zones",
+      "href": "#zones"
+    },
+    "showcaseCards": [
+      {
+        "id": "sc1",
+        "title": "5v5 Bootcamp",
+        "tag": "SCRIM WING",
+        "image": "/images/zone-bootcamp.svg",
+        "glow": "amber"
+      },
+      {
+        "id": "sc2",
+        "title": "Pro Esports PC",
+        "tag": "RTX 5090 • 360HZ",
+        "image": "/images/zone-pc.jpg",
+        "glow": "violet"
+      },
+      {
+        "id": "sc3",
+        "title": "Veilbound Arena",
+        "tag": "FRIDAY LAN",
+        "image": "/veilbound.png",
+        "glow": "cyan"
+      }
+    ],
+    "tickerItems": [
+      "RTX 5090 LIQUID-COOLED RIGS",
+      "360HZ QD-OLED DISPLAYS",
+      "10GBPS SYMMETRICAL FIBER",
+      "120+ PRE-LOADED ESPORTS TITLES",
+      "FRIDAY 5V5 LAN TOURNAMENTS",
+      "DIRECT-DRIVE SIM RACING BAYS"
+    ]
+  },
+  "about": {
+    "eyebrow": "THE ARENA BLUEPRINT",
+    "heading": "Next-Gen Esports & Gaming Sanctuary",
+    "paragraph1": "Step inside a 6,500 sq ft competitive gaming arena engineered for zero-compromise play. Every station is tuned with RTX 5090 graphics, 360Hz QD-OLED displays, rapid-trigger keyboards, and sub-5ms symmetrical fiber routing.",
+    "paragraph2": "Whether you are grinding ranked queues, scrimming with your 5-stack in soundproof glass bootcamps, or chasing apex laps in 20Nm direct-drive sim rigs, Nexus delivers tournament-stage precision every session.",
+    "footnote": "48 Pro Rigs • 10Gbps Fiber • Open Till 3:00 AM",
+    "ctaLabel": "Explore Arsenal",
+    "ctaHref": "#zones",
+    "stats": [
+      { "id": "st1", "value": 48, "suffix": "+", "labelLine1": "Custom", "labelLine2": "Pro Rigs" },
+      { "id": "st2", "value": 360, "suffix": "Hz", "labelLine1": "QD-OLED", "labelLine2": "Displays" },
+      { "id": "st3", "value": 10, "suffix": "G", "labelLine1": "Redundant", "labelLine2": "Fiber Ping" },
+      { "id": "st4", "value": 120, "suffix": "+", "labelLine1": "Pre-Loaded", "labelLine2": "Titles" }
+    ],
+    "stackedCards": [
+      {
+        "id": "ac1",
+        "title": "Direct-Drive Sim Bay",
+        "meta": "20Nm Force • 4 Bays",
+        "price": "$16/hr",
+        "likes": 94,
+        "image": "/images/zone-sim.svg"
+      },
+      {
+        "id": "ac2",
+        "title": "4K OLED Console Pod",
+        "meta": "PS5 Pro • Up to 6",
+        "price": "$22/hr",
+        "likes": 88,
+        "image": "/images/zone-console.svg"
+      },
+      {
+        "id": "ac3",
+        "title": "Pro Arena Station #07",
+        "meta": "RTX 5090 • 360Hz OLED",
+        "price": "$8/hr",
+        "likes": 142,
+        "image": "/images/zone-pc.jpg"
+      }
+    ]
+  },
+  "zones": {
+    "eyebrow": "PLAY AT NEXUS",
+    "title1": "Featured",
+    "title2": "Games",
+    "description": "Pick a game and see which setup to book for ranked matches, fight nights, or sim racing.",
+    "items": [
+      {
+        "id": "pro-pc",
+        "number": "01",
+        "tag": "COMPETITIVE",
+        "title": "VALORANT & CS2",
+        "subtitle": "Ranked tactical shooters on pro PCs",
+        "rate": "$8 / hr",
+        "image": "/images/zone-pc.jpg",
+        "specs": ["RTX 5090 32GB", "Ryzen 7 9800X3D", "360Hz QD-OLED", "8000Hz Polling"],
+        "description": "Queue for VALORANT or Counter-Strike 2 in the Pro PC Arena with a 360Hz display, rapid-trigger keyboard, and open-back headphones."
+      },
+      {
+        "id": "console-pods",
+        "number": "02",
+        "tag": "FIGHTING GAMES",
+        "title": "TEKKEN 8 & SF6",
+        "subtitle": "Local versus matches in private console pods",
+        "rate": "$22 / hr per booth",
+        "image": "/images/zone-console.svg",
+        "specs": ["PS5 Pro & Xbox X", "77\" 4K 120Hz OLED", "Dolby Atmos", "Up to 6 Guests"],
+        "description": "Play Tekken 8 or Street Fighter 6 in a private Console Pod. DualSense Edge controllers are available, and you can request a fight stick."
+      },
+      {
+        "id": "sim-vr",
+        "number": "03",
+        "tag": "SIM RACING",
+        "title": "iRacing & ACC",
+        "subtitle": "Circuit racing on direct-drive rigs",
+        "rate": "$16 / hr",
+        "image": "/images/zone-sim.svg",
+        "specs": ["20Nm Direct-Drive", "Load-Cell Pedals", "Triple 4K Curved", "Wireless PCVR"],
+        "description": "Run practice laps or race in iRacing and Assetto Corsa Competizione in the Sim & VR Bays, with direct-drive wheels, load-cell pedals, and triple displays."
+      },
+      {
+        "id": "bootcamp",
+        "number": "04",
+        "tag": "5V5 SCRIMS",
+        "title": "LEAGUE & DOTA 2",
+        "subtitle": "Team scrims on five matched PCs",
+        "rate": "$45 / hr per suite",
+        "image": "/images/zone-bootcamp.svg",
+        "specs": ["5 Matched Pro PCs", "Coach VOD Wall", "10Gbps Dedicated", "Broadcast Cam Rig"],
+        "description": "Bring your five-player League of Legends or Dota 2 roster to the Bootcamp Suite and review matches together on the coach VOD wall."
+      },
+      {
+        "id": "veilbound-lan",
+        "number": "05",
+        "tag": "FRIDAY LAN",
+        "title": "VEILBOUND",
+        "subtitle": "Community showcase at Friday LAN",
+        "rate": "$15 Entry",
+        "image": "/veilbound.png",
+        "specs": ["Live Shoutcasting", "16-Team Brackets", "Prize Pool Drops", "Stage Broadcast"],
+        "description": "Ask about the Veilbound community showcase at Friday LAN, alongside rotating tournament brackets."
+      },
+      {
+        "id": "ranked-duo",
+        "number": "06",
+        "tag": "BATTLE ROYALE",
+        "title": "APEX & FORTNITE",
+        "subtitle": "Battle royale with a dual-PC streaming setup",
+        "rate": "$18 / hr",
+        "image": "/images/zone-pc.jpg",
+        "specs": ["Dual-PC Capture", "Shure SM7B XLR", "Key Light Array", "10G Upload Pipe"],
+        "description": "Play Apex Legends or Fortnite and use the Streamer Studio to broadcast your matches with dual-PC capture and OBS scene profiles."
+      }
+    ]
+  },
+  "gameNight": {
+    "eyebrow": "THE NEXUS EXPERIENCE",
+    "title1": "Make It",
+    "title2": "A Game Night",
+    "description": "Drop in for ranked play, get the group together for local multiplayer, or book the bootcamp suite for a team practice.",
+    "experiences": [
+      {
+        "id": "ranked-night",
+        "title": "Ranked sessions",
+        "description": "Settle into the Pro PC Arena for ranked play on a 360Hz display with a rapid-trigger keyboard.",
+        "image": "/images/zone-pc.jpg",
+        "detail": "Pro PC Arena · $8 / hr"
+      },
+      {
+        "id": "group-night",
+        "title": "Private game nights",
+        "description": "Bring up to six guests for couch co-op or a local fighting-game bracket.",
+        "image": "/images/zone-console.svg",
+        "detail": "Console Pod · $22 / hr"
+      },
+      {
+        "id": "team-practice",
+        "title": "Team practice",
+        "description": "Run 5v5 scrims on matched PCs and review rounds together on the coach VOD wall.",
+        "image": "/images/zone-bootcamp.svg",
+        "detail": "Bootcamp Suite · $45 / hr"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "INSIDE NEXUS",
+    "title1": "Arena",
+    "title2": "Gallery",
+    "description": "Select a photo for a closer look.",
+    "items": [
+      {
+        "id": "g1",
+        "title": "Main Arena Night Glow",
+        "category": "PRO ARENA",
+        "image": "/images/gallery/main-arena.webp",
+        "caption": "28 tournament rigs running synced ambient telemetry."
+      },
+      {
+        "id": "g2",
+        "title": "360Hz QD-OLED Battlestation",
+        "category": "HARDWARE",
+        "image": "/images/gallery/battlestation.webp",
+        "caption": "Zero-clutter magnetic desk routing & rapid-trigger peripherals."
+      },
+      {
+        "id": "g3",
+        "title": "Private 4K Console Lounge",
+        "category": "SQUAD PODS",
+        "image": "/images/gallery/console-lounge.webp",
+        "caption": "Acoustic velvet booths designed for fight nights & co-op."
+      },
+      {
+        "id": "g4",
+        "title": "Direct-Drive Apex Cockpit",
+        "category": "SIM RACING",
+        "image": "/images/gallery/racing-cockpit.webp",
+        "caption": "Triple curved 4K wraparound rigs with 20Nm force feedback."
+      },
+      {
+        "id": "g5",
+        "title": "5v5 Glass Bootcamp Wing",
+        "category": "SCRIM SUITE",
+        "image": "/images/gallery/bootcamp-suite.webp",
+        "caption": "Sound-isolated team rooms with coach replay monitors."
+      },
+      {
+        "id": "g6",
+        "title": "Creator Broadcast Desk",
+        "category": "STREAM STUDIO",
+        "image": "/images/gallery/broadcast-desk.webp",
+        "caption": "Dual-PC 4K60 capture stations with studio XLR acoustics."
+      },
+      {
+        "id": "g7",
+        "title": "Veilbound Launch Showcase",
+        "category": "LAN EVENT",
+        "image": "/images/gallery/lan-showcase.webp",
+        "caption": "Community launch night & custom lore tournament stage."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "PLAYER FEED",
+    "title1": "Player",
+    "title2": "Testimonials",
+    "description": "",
+    "items": [
+      {
+        "id": "t1",
+        "handle": "@kuro_fps",
+        "name": "Devon Reyes",
+        "role": "Immortal 3 Valorant • Regular",
+        "rating": 5,
+        "quote": "Having Wooting rapid-trigger keyboards and real 360Hz OLEDs out of the box is unreal. Zero packet loss and rock-solid 500+ FPS for a 6-hour ranked climb."
+      },
+      {
+        "id": "t2",
+        "handle": "@mira.streams",
+        "name": "Mira Takahashi",
+        "role": "Twitch Partner • Bootcamp Host",
+        "rating": 5,
+        "quote": "We booked the 5v5 glass suite for our community tournament. Soundproofing is legit, 10Gbps upload speed never flinched, and the replay wall worked seamlessly."
+      },
+      {
+        "id": "t3",
+        "handle": "@apex_julian",
+        "name": "Julian Vance",
+        "role": "iRacing League Driver",
+        "rating": 5,
+        "quote": "Their direct-drive sim bays are better tuned than setups costing $12k at home. Triple 4K wraparound with proper FOV calibration—worth every single dollar."
+      },
+      {
+        "id": "t4",
+        "handle": "@zoe_fgc",
+        "name": "Zoe Alverez",
+        "role": "Tekken 8 Tournament Organizer",
+        "rating": 5,
+        "quote": "Ran a 32-player bracket in the Console Pods. Zero screen lag on those 77-inch OLEDs and the acoustic slat booths kept the hype loud without bleeding into the PC wing."
+      },
+      {
+        "id": "t5",
+        "handle": "@kael_builds",
+        "name": "Kaelen Brooks",
+        "role": "Arena Member",
+        "rating": 5,
+        "quote": "Cleanest esports arena I have ever walked into. Every Superlight mouse is wiped down between sessions, chairs are Herman Millers, and USB-C hubs make gear swaps instant."
+      },
+      {
+        "id": "t6",
+        "handle": "@nina_gg",
+        "name": "Nina Lindqvist",
+        "role": "Collegiate Captain",
+        "rating": 5,
+        "quote": "Our university roster practices here twice a week. Being able to pull instant replays onto the coach monitor changed how we prep for nationals."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "KNOWLEDGE BASE",
+    "title1": "Arena",
+    "title2": "FAQ",
+    "description": "Gear, bookings, and Friday brackets.",
+    "categories": ["All", "Rigs & Gear", "Tournaments", "Booking"],
+    "items": [
+      {
+        "id": "q1",
+        "category": "Rigs & Gear",
+        "question": "Can I bring my own mouse, keyboard, or controller?",
+        "answer": "Yes. Plug your own gear into the station’s USB-C or USB-A hub."
+      },
+      {
+        "id": "q2",
+        "category": "Rigs & Gear",
+        "question": "Are my game accounts and logins safe on shared PCs?",
+        "answer": "Shared PCs reset local session data after each booking."
+      },
+      {
+        "id": "q3",
+        "category": "Booking",
+        "question": "Do I need a reservation, or can I walk in with friends?",
+        "answer": "Walk-ins are welcome. Book ahead for weekend evenings or a 5v5 suite."
+      },
+      {
+        "id": "q4",
+        "category": "Booking",
+        "question": "What if a game I want to play isn't pre-installed?",
+        "answer": "Over 120 games are ready to play. Ask the desk about other Steam or Epic titles."
+      },
+      {
+        "id": "q5",
+        "category": "Tournaments",
+        "question": "How do Friday Night LAN tournaments work?",
+        "answer": "Brackets rotate every Friday at 8 PM. Enter solo or bring your squad."
+      },
+      {
+        "id": "q6",
+        "category": "Tournaments",
+        "question": "Can creators stream live from the arena?",
+        "answer": "Yes. Streamer Studios have dual-PC capture, cameras, lighting, and microphones."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "RESERVE & COMMAND",
+    "title1": "Contact",
+    "title2": "Us",
+    "description": "Reach the arena desk or plan your next session.",
+    "zones": [
+      { "id": "pc", "label": "Pro PC Arena ($8/hr)", "rate": 8 },
+      { "id": "console", "label": "4K Console Pod ($22/hr)", "rate": 22 },
+      { "id": "sim", "label": "Sim & VR Bay ($16/hr)", "rate": 16 },
+      { "id": "bootcamp", "label": "5v5 Bootcamp Suite ($45/hr)", "rate": 45 }
+    ]
+  },
+  "tournaments": {
+    "id": "tournaments",
+    "eyebrow": "COMPETITIVE PLAY",
+    "title1": "Friday LAN",
+    "title2": "Tournaments",
+    "cards": [
+      {
+        "title": "Friday Night LAN",
+        "detail": "Fridays at 8 PM · Rotating brackets",
+        "image": "/images/zone-bootcamp.svg"
+      },
+      {
+        "title": "Veilbound Showcase",
+        "detail": "Community event",
+        "image": "/veilbound.png"
+      }
+    ],
+    "action": {
+      "label": "Ask About Tournaments",
+      "href": "#reserve"
+    }
+  },
+  "teams": {
+    "id": "teams",
+    "eyebrow": "SQUAD PLAY",
+    "title1": "Our",
+    "title2": "Teams",
+    "cards": [
+      {
+        "title": "5v5 Squads",
+        "detail": "Practice together in the bootcamp suite.",
+        "image": "/images/zone-bootcamp.svg"
+      },
+      {
+        "title": "Free Agents",
+        "detail": "Find teammates at Friday LAN.",
+        "image": "/images/zone-pc.jpg"
+      }
+    ],
+    "action": {
+      "label": "Book a Team Session",
+      "href": "#reserve"
+    }
+  },
+  "footer": {
+    "description": "A next-generation competitive gaming arena, 5v5 esports bootcamp, and sim racing hub engineered for zero-compromise play until 3 AM.",
+    "copyright": "© 2026 NEXUS ESPORTS ARENA. ALL RIGS ONLINE.",
+    "quickLinks": [
+      { "label": "Arena", "href": "#home" },
+      { "label": "About", "href": "#about" },
+      { "label": "Play Zones", "href": "#zones" },
+      { "label": "Game Night", "href": "#game-night" },
+      { "label": "Tournaments", "href": "#tournaments" },
+      { "label": "Our Teams", "href": "#teams" },
+      { "label": "Reserve", "href": "#reserve" }
+    ],
+    "zoneLinks": [
+      { "label": "Pro PC Arena", "href": "#zones" },
+      { "label": "4K Console Pods", "href": "#zones" },
+      { "label": "Sim & VR Bays", "href": "#zones" },
+      { "label": "5v5 Bootcamps", "href": "#zones" }
+    ]
+  }
+}
